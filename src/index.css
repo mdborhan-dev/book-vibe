@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+.playfair-display-font {
+  font-family: "Playfair Display", serif;
+}
+
+body {
+  font-family: "Work Sans", sans-serif;
+}
+
+.btn-primary {
+    background-color: #23BE0A;
+    border: 1px solid #23BE0A;
+    color: white;
+    border-radius: 0.375rem;
+    box-shadow: 0 1px 2px 0 #23BE0A;
+}
+ .text-primary{
+    color: #23BE0A;
+ }
+.btn-secondary {
+    background-color: #59C6D2;
+    border: 1px solid #59C6D2;
+    color: white;
+    border-radius: 0.375rem;
+    box-shadow: 0 1px 2px 0 #59C6D2;
+}
